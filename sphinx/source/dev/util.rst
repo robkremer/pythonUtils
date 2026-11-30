@@ -27,6 +27,7 @@ Submodules
    util.actionDialog
    util.attribute
    util.attributeEditor
+   util.buildInfo
    util.choiceDialog
    util.command
    util.commandParser
